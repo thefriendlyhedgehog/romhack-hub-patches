@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Safety guard: NEVER commit copyrighted ROM binaries (patches ONLY!)
+*.gba
+*.gbc
+*.gb
+*.nds
+*.sfc
+*.smc
+*.nes
+*.n64
+*.z64
+*.iso
+*.nsp
+*.xci
